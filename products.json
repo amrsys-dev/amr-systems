@@ -622,16 +622,16 @@
     },
     {
       "slug": "hostel",
-      "name": "Hostel",
+      "name": "Rooms",
       "status": "live",
-      "app_url": "https://hostel.amrsys.net",
+      "app_url": "https://rooms.amrsys.net",
       "demo_url": "",
       "icon": "/assets/icons/hostel.webp",
       "accent": "#E0412A",
       "pwa": true,
       "i18n": {
         "ru": {
-          "tagline": "Свободные места в хостелах Мекки и Медины - в реальном времени",
+          "tagline": "Хостелы, квартиры и отели в Мекке и Медине - свободные места видно сразу",
           "description": "Выберите город и район - и сразу видно, где есть свободные места: мужские, женские и семейные. Цена за сутки и за месяц, фото, точка на карте. Бронь в пару нажатий уходит владельцу в Telegram. Гостям бесплатно.",
           "steps": [
             "Выберите Мекку или Медину и район.",
@@ -649,7 +649,7 @@
           ]
         },
         "en": {
-          "tagline": "Free beds in Makkah and Madinah hostels - in real time",
+          "tagline": "Hostels, apartments and hotels in Makkah and Madinah - free places at a glance",
           "description": "Pick a city and district and see at once where beds are free: men, women and family. Price per day and per month, photos, map pin. A booking in a couple of taps goes to the owner in Telegram. Free for guests.",
           "steps": [
             "Choose Makkah or Madinah and a district.",
@@ -667,7 +667,7 @@
           ]
         },
         "ar": {
-          "tagline": "الأسرّة المتاحة في سكنات مكة والمدينة - لحظة بلحظة",
+          "tagline": "نُزُل وشقق وفنادق في مكة والمدينة - الأماكن المتاحة فوراً",
           "description": "اختر المدينة والحي وسترى فوراً أين توجد أسرّة متاحة: رجال ونساء وعائلات. السعر لليوم وللشهر، صور، وموقع على الخريطة. الحجز بنقرتين يصل إلى المالك في تيليجرام. مجاني للضيوف.",
           "steps": [
             "اختر مكة أو المدينة والحي.",
@@ -685,7 +685,7 @@
           ]
         },
         "uz": {
-          "tagline": "Makka va Madinadagi hostellarda boʻsh joylar - real vaqtda",
+          "tagline": "Makka va Madinadagi hostel, kvartira va mehmonxonalar - boʻsh joylar darhol koʻrinadi",
           "description": "Shahar va tumanni tanlang - qayerda boʻsh joy borligi darhol koʻrinadi: erkaklar, ayollar va oilaviy. Sutkalik va oylik narx, rasmlar, xaritadagi nuqta. Bron bir-ikki bosishda egasiga Telegramda boradi. Mehmonlar uchun bepul.",
           "steps": [
             "Makka yoki Madinani va tumanni tanlang.",
@@ -703,7 +703,7 @@
           ]
         },
         "tg": {
-          "tagline": "Ҷойҳои холӣ дар хостелҳои Макка ва Мадина - дар вақти воқеӣ",
+          "tagline": "Хостелҳо, хонаҳо ва меҳмонхонаҳо дар Макка ва Мадина - ҷойҳои холӣ фавран намоён",
           "description": "Шаҳр ва ноҳияро интихоб кунед - фавран дида мешавад, ки куҷо ҷойи холӣ ҳаст: мардона, занона ва оилавӣ. Нарх барои шабонарӯз ва моҳ, аксҳо, нуқта дар харита. Брон бо ду ангушт ба соҳиб дар Telegram меравад. Барои меҳмонон ройгон.",
           "steps": [
             "Макка ё Мадина ва ноҳияро интихоб кунед.",

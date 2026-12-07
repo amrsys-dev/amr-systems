@@ -82,7 +82,9 @@ ${alternates.map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" href="$
 <link rel="apple-touch-icon" href="${icon || "/assets/apple-touch-icon.png"}">
 <script>${THEME_BOOT}</script>
 <link rel="stylesheet" href="${CSS_URL}">
-<script src="${JS_URL}" defer></script>
+${home ? `<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+` : ""}<script src="${JS_URL}" defer></script>
 </head>
 <body>
 ${monoSym}

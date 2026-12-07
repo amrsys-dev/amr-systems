@@ -361,3 +361,36 @@ section{padding:32px 0}
 @media(max-width:680px){.h-grid{grid-template-columns:1fr}}
 .eco .pl.d1{animation-delay:-.7s}.eco .pl.d2{animation-delay:-1.4s}.eco .pl.d3{animation-delay:-2.1s}.eco .pl.d4{animation-delay:-2.8s}.eco .pl.d5{animation-delay:-.35s}.eco .pl.d6{animation-delay:-1.75s}.eco .pl.d7{animation-delay:-2.45s}
 .phero{--a:#F28A32}.acc-self{--a:#19D18F}.acc-safar{--a:#22C55E}.acc-cutting{--a:#3B82F6}.acc-bazar{--a:#A855F7}.acc-vision{--a:#00BFFF}.acc-hub{--a:#9B7BFF}
+
+/* ===== 07.12.2026: светлая тема главной и страниц продуктов (data-mode=light: «Светлая» или «Авто» на светлом телефоне) ===== */
+.dd-th>summary{padding:0 10px}.dd-th>summary:after{display:none}
+.ti-d{display:none}:root[data-mode=dark] .ti-l{display:none}:root[data-mode=dark] .ti-d{display:inline}
+:root.home[data-mode=light]{--bg:#F3F6F9;--surface:#FFFFFF;--elev:#EAF0F5;--border:#D5DEE6;--text:#0E1A24;--text2:#4E5C69;--secondary:#E6EEF5;
+  --mono-a:#2A3440;--mono-b:#55606C;--mono-c:#E0761E;--mono-edge:#C9A44C;--line:rgba(20,45,70,.12);color-scheme:light}
+[data-mode=light] body{background:#F3F6F9}
+[data-mode=light] .hdr{background:rgba(243,246,249,.86);border-bottom-color:var(--line)}
+[data-mode=light] .home .login,[data-mode=light].home .login{border-color:rgba(14,26,36,.35)}
+[data-mode=light] .h-hero{background:radial-gradient(ellipse at 74% 48%,rgba(0,150,220,.12),transparent 40%),radial-gradient(ellipse at 80% 85%,rgba(242,138,50,.14),transparent 32%),linear-gradient(115deg,#FFFFFF,#F3F6F9 50%,#EAF1F7)}
+[data-mode=light] .h-hero:before{opacity:.3}
+[data-mode=light] .eyebrow,[data-mode=light] .kick{color:#5A6876}
+[data-mode=light] .h-hero h1,[data-mode=light] .h-sh h2,[data-mode=light] .h-id h2,[data-mode=light] .pc .ct b,[data-mode=light] .sn b,[data-mode=light] .h-band b,[data-mode=light] .h-id-list b,[data-mode=light] .prod h2,[data-mode=light] .prod .phero .tag{color:#0E1A24}
+[data-mode=light] .h-lead,[data-mode=light] .h-id-sub,[data-mode=light] .pc p,[data-mode=light] .prod .phero .desc{color:#3E4C59}
+[data-mode=light] .hb-s,[data-mode=light] .prod .btn-s,[data-mode=light] .prod .btn-g{background:#FFFFFF;color:#0E1A24;border-color:rgba(14,26,36,.22)}
+[data-mode=light] .h-pf{color:#4E5C69}[data-mode=light] .h-pf svg{stroke:#4E5C69}
+[data-mode=light] .eco text{fill:#1C2A36}[data-mode=light] .eco .idl{fill:#4E5C69}
+[data-mode=light] .eco .nd circle{fill:#FFFFFF}[data-mode=light] .eco .core{fill:#FFFFFF}
+[data-mode=light] .eco .ln.cu,[data-mode=light] .eco .ln.bl{filter:none;stroke-opacity:.9}
+[data-mode=light] .h-ben{background:linear-gradient(90deg,#FFFFFF,#F1F6FA,#FFFFFF)}
+[data-mode=light] .hbn svg,[data-mode=light] .eco .idr{filter:none}
+[data-mode=light] .h-show{background:radial-gradient(ellipse at 50% 60%,rgba(0,150,220,.08),transparent 60%)}
+[data-mode=light] .lap{box-shadow:0 0 0 1px #2C3B48,0 30px 60px -30px rgba(10,30,50,.45)}
+[data-mode=light] .phn{box-shadow:0 0 0 1px #4B5A67,0 24px 50px rgba(10,30,50,.35)}
+[data-mode=light] .pc{background:linear-gradient(160deg,#FFFFFF,#F2F6FA);box-shadow:0 16px 34px -24px var(--a)}
+[data-mode=light] .pc .shot img{box-shadow:0 0 0 6px #E3E9EF,0 0 0 7px #C9D3DC,0 10px 24px rgba(10,30,50,.25)}
+[data-mode=light] .sn{background:#FFFFFF}
+[data-mode=light] .h-band{background:linear-gradient(120deg,#FFFFFF,#F2F7FB 60%,#FFF4EA);border-color:rgba(0,150,220,.25);box-shadow:0 10px 40px -24px rgba(0,150,220,.35)}
+[data-mode=light] .h-id{background:radial-gradient(ellipse at 75% 50%,rgba(242,138,50,.10),transparent 55%)}
+[data-mode=light] .prod .anchor{background:linear-gradient(160deg,#FFFFFF,#F2F6FA);border-color:color-mix(in srgb,var(--a) 40%,#D5DEE6)}
+[data-mode=light] .prod .steps li,[data-mode=light] .prod .feats div,[data-mode=light] .prod .inst div{background:#FFFFFF;border-color:#D5DEE6;color:#0E1A24}
+[data-mode=light] .prod .steps li:before{color:#0E1A24}
+[data-mode=light] .h-tabs span{color:#4E5C69}

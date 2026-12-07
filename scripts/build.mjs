@@ -32,7 +32,8 @@ const CSS_URL = `/assets/site.${h(css)}.css`;
 const JS_URL = `/assets/site.${h(js)}.js`;
 
 // Встроенный скрипт темы (до отрисовки, чтобы не мигало). Его хэш идёт в CSP.
-export const THEME_BOOT = `try{var t=localStorage.getItem("amr-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}`;
+// 07.12.2026: data-mode - итоговая тема (светлая/тёмная), «Авто» - как в телефоне посетителя.
+export const THEME_BOOT = `try{var r=document.documentElement,t=localStorage.getItem("amr-theme");if(t==="light"||t==="dark")r.setAttribute("data-theme",t);var d=t==="dark"||(t!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);r.setAttribute("data-mode",d?"dark":"light")}catch(e){}`;
 export const THEME_BOOT_HASH = "sha256-" + createHash("sha256").update(THEME_BOOT).digest("base64");
 
 const monoSym = `<svg class="sprite" width="0" height="0" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="var(--mono-a)"/><stop offset=".55" stop-color="var(--mono-b)"/><stop offset="1" stop-color="var(--mono-c)"/></linearGradient><symbol id="amr" viewBox="0 0 290.4 100"><path fill-rule="evenodd" d="${MONO_D}"/></symbol></defs></svg>`;
@@ -91,6 +92,15 @@ ${monoSym}
 <a class="skip" href="#main">${l === "ar" ? "تخطَّ إلى المحتوى" : "↓"}</a>`;
 }
 
+// 07.12.2026: выбор темы рядом с языком - Авто (как в телефоне), Светлая, Тёмная
+const THEME_L = {
+  ru: { title: "Тема", auto: "Авто", light: "Светлая", dark: "Тёмная" },
+  en: { title: "Theme", auto: "Auto", light: "Light", dark: "Dark" },
+  ar: { title: "المظهر", auto: "تلقائي", light: "فاتح", dark: "داكن" },
+  uz: { title: "Mavzu", auto: "Avto", light: "Yorugʻ", dark: "Qorongʻi" },
+  tg: { title: "Мавзӯъ", auto: "Худкор", light: "Равшан", dark: "Торик" },
+};
+
 function header(l, langHrefs, home, isHome = false) {
   const t = T[l];
   return `<header class="hdr"><div class="wrap">
@@ -99,6 +109,8 @@ function header(l, langHrefs, home, isHome = false) {
 ${isHome ? `<a class="nav-link" href="#eco">${esc(t.nav_eco)}</a><a class="nav-link" href="#id">${esc(t.nav_id)}</a><a class="nav-link" href="#show">${esc(t.nav_how)}</a>` : ""}<a class="nav-link" href="${home}#products">${esc(t.nav_products)}</a>
 <details class="dd"><summary aria-label="${esc(t.language)}"><span class="flag" aria-hidden="true">${FLAGS[l]}</span>${l.toUpperCase()}</summary>
 <div class="dd-menu"><a href="${langHrefs.ru}" data-lang-set="auto"><span class="flag" aria-hidden="true">🌐</span>${esc({ ru: "Авто", en: "Auto", ar: "تلقائي", uz: "Avto", tg: "Худкор" }[l])}</a>${LANGS.map((x) => `<a href="${langHrefs[x]}" hreflang="${x}" lang="${x}" data-lang-set="${x}"${x === l ? ' aria-current="true"' : ""}><span class="flag" aria-hidden="true">${FLAGS[x]}</span>${esc(T[x].lang_name)}</a>`).join("")}</div></details>
+<details class="dd dd-th"><summary aria-label="${esc(THEME_L[l].title)}"><span class="ti-l" aria-hidden="true">☀️</span><span class="ti-d" aria-hidden="true">🌙</span></summary>
+<div class="dd-menu">${["auto", "light", "dark"].map((x) => `<button type="button" data-theme-set="${x}" aria-pressed="false"><span aria-hidden="true">${{ auto: "🌗", light: "☀️", dark: "🌙" }[x]}</span>${esc(THEME_L[l][x])}</button>`).join("")}</div></details>
 <a class="login" href="https://id.amrsys.net" rel="noopener">${esc(t.login)}</a>
 </div></header>`;
 }

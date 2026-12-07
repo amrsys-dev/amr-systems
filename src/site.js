@@ -75,3 +75,39 @@
   ["pointerdown", "touchstart", "wheel", "mouseenter"].forEach(function (e) { sc.addEventListener(e, hold, { passive: true }); });
   if (!reduce) timer = setInterval(function () { if (Date.now() > idleUntil && !document.hidden) go(cur + 1); }, 5000);
 })();
+
+// 07.12.2026: живое появление главной (GSAP + ScrollTrigger, свои файлы на нашем сайте).
+// Только главная, только если в телефоне не включено «меньше движения». Двигаем лишь прозрачность и сдвиг - это быстро на любом телефоне.
+(function () {
+  var g = window.gsap, ST = window.ScrollTrigger;
+  if (!g || !ST || !document.querySelector(".h-hero")) return;
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  g.registerPlugin(ST);
+  g.defaults({ ease: "power3.out" });
+
+  // Первый экран: подзаголовок, заголовок, текст, кнопки - по очереди; схема экосистемы - мягко из глубины
+  g.from(".h-hero .eyebrow, .h-hero h1, .h-hero .h-lead, .h-hero .h-acts, .h-hero .h-pf", { y: 22, opacity: 0, duration: 0.8, stagger: 0.09 });
+  g.from(".h-hero .eco", { scale: 0.94, opacity: 0, duration: 1.1, delay: 0.15 });
+
+  // Остальное - появляется при прокрутке, группами
+  function reveal(sel, y) {
+    var els = document.querySelectorAll(sel);
+    if (!els.length) return;
+    g.set(els, { y: y || 26, opacity: 0 });
+    ST.batch(els, {
+      start: "top 88%",
+      once: true,
+      onEnter: function (b) { g.to(b, { y: 0, opacity: 1, duration: 0.75, stagger: 0.08, overwrite: true }); },
+    });
+  }
+  reveal(".h-ben .hbn", 18);
+  reveal(".h-sh");
+  reveal(".h-id-in > div:first-child h2, .h-id-sub, .h-id-list li", 20);
+  reveal(".h-grid .pc", 30);
+  reveal(".h-soon .sn", 18);
+  reveal(".h-band", 24);
+
+  // Телефон AMR ID - лёгкий параллакс за прокруткой
+  var ph = document.querySelector(".h-id-ph .phn");
+  if (ph) g.fromTo(ph, { y: 40 }, { y: -40, ease: "none", scrollTrigger: { trigger: ".h-id", start: "top bottom", end: "bottom top", scrub: 0.6 } });
+})();

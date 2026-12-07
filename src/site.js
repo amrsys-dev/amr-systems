@@ -9,11 +9,14 @@
   function applyTheme(t) {
     if (t === "light" || t === "dark") root.setAttribute("data-theme", t); else root.removeAttribute("data-theme");
     var dark = t === "dark" || (t !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+    root.setAttribute("data-mode", dark ? "dark" : "light");
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m && !root.classList.contains("home")) m.setAttribute("content", dark ? "#0D1713" : "#F4F7F3");
+    if (m) m.setAttribute("content", root.classList.contains("home") ? (dark ? "#050A10" : "#F3F6F9") : dark ? "#0D1713" : "#F4F7F3");
     document.querySelectorAll("[data-theme-set]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-theme-set") === (t || "auto"))); });
   }
   applyTheme(store("amr-theme") || "auto");
+  // «Авто»: телефон сменил тему (например, вечером) - сайт меняет следом
+  if (window.matchMedia) { var mq = matchMedia("(prefers-color-scheme: dark)"); var on = function () { if (!store("amr-theme") || store("amr-theme") === "auto") applyTheme("auto"); }; if (mq.addEventListener) mq.addEventListener("change", on); else if (mq.addListener) mq.addListener(on); }
   document.querySelectorAll("[data-theme-set]").forEach(function (b) {
     b.addEventListener("click", function () {
       var t = b.getAttribute("data-theme-set"); store("amr-theme", t); applyTheme(t);

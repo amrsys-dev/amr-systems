@@ -127,7 +127,7 @@ function footer(l) {
 const badge = (s, l) => `<span class="badge ${esc(s)}">${esc(T[l]["status_" + s] || s)}</span>`;
 const iconImg = (p, size, cls = "") => `<img${cls ? ` class="${cls}"` : ""} src="${esc(p.icon)}" alt="" width="${size}" height="${size}" decoding="async">`;
 
-const LIVE = ["id", "self", "safar", "hostel", "bazar", "cutting"];
+const LIVE = ["id", "self", "safar", "hostel", "bazar", "service", "cutting"];
 // Product colours, the same as on the home page cards.
 const bySlug = (slug) => products.find((p) => p.slug === slug);
 
@@ -138,7 +138,7 @@ function ecoSvg(t) {
   // [slug, x, y, side]  side: cu = production (copper), bl = personal (blue)
   const nodes = [
     ["id", 320, 66, "cu"],
-    ["vision", 92, 120, "cu"], ["constructor", 92, 290, "cu"], ["cutting", 92, 460, "cu"],
+    ["service", 92, 120, "cu"], ["constructor", 92, 290, "cu"], ["cutting", 92, 460, "cu"],
     ["self", 548, 120, "bl"], ["bazar", 548, 290, "bl"], ["safar", 548, 460, "bl"],
     ["hostel", 320, 514, "bl"],
   ];

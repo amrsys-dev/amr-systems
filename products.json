@@ -516,7 +516,8 @@
             "Пайвасти кушода барои барномаҳои дигар"
           ]
         }
-      }
+      },
+      "hidden": true
     },
     {
       "slug": "bazar",
@@ -723,6 +724,108 @@
       }
     },
     {
+      "slug": "service",
+      "name": "AMR Service",
+      "status": "live",
+      "app_url": "https://service.amrsys.net",
+      "demo_url": "",
+      "icon": "/assets/icons/service.webp",
+      "accent": "#E0A33A",
+      "pwa": true,
+      "i18n": {
+        "ru": {
+          "tagline": "Мастера рядом: ремонт авто, дома и оборудования",
+          "description": "Опишите проблему своими словами - помощник подскажет, что это может быть, где искать запчасти и мастеров рядом. Заявка «Нужен мастер» бесплатно уходит 3 мастерам вашего города. AMR только площадка: цену, сроки и оплату вы согласуете с мастером напрямую.",
+          "steps": [
+            "Опишите проблему: например, «машина дёргается, горит лампа двигателя».",
+            "Помощник разберёт её и покажет запчасти и мастерские рядом.",
+            "Нажмите «Нужен мастер» - заявка уйдёт 3 мастерам города.",
+            "Мастер свяжется с вами в WhatsApp или Telegram."
+          ],
+          "features": [
+            "Разбор проблемы помощником",
+            "Авто, дом и квартиры, промышленность",
+            "Заявка 3 мастерам бесплатно",
+            "Поиск запчастей и мастерских рядом",
+            "Отзывы 👍/👎 и значок «Проверен»",
+            "Мастерам - 50 SAR в месяц"
+          ]
+        },
+        "en": {
+          "tagline": "Masters nearby: car, home and equipment repair",
+          "description": "Describe the problem in your own words - the assistant suggests what it may be, where to find parts and masters nearby. A free \"Need a master\" request goes to 3 masters in your city. AMR is only a platform: agree price, time and payment with the master directly.",
+          "steps": [
+            "Describe the problem, e.g. \"the car jerks, engine light is on\".",
+            "The assistant analyses it and shows parts and workshops nearby.",
+            "Tap \"Need a master\" - the request goes to 3 masters in the city.",
+            "A master contacts you in WhatsApp or Telegram."
+          ],
+          "features": [
+            "Problem analysis by the assistant",
+            "Car, home and industry",
+            "Free request to 3 masters",
+            "Parts and workshops nearby",
+            "👍/👎 reviews and a \"Verified\" badge",
+            "Masters: 50 SAR per month"
+          ]
+        },
+        "ar": {
+          "tagline": "فنيون بالقرب منك: صيانة السيارات والمنازل والمعدات",
+          "description": "اشرح المشكلة بكلماتك - يقترح المساعد سببها المحتمل وأين تجد قطع الغيار والفنيين القريبين. طلب «أحتاج فنيًا» يصل مجانًا إلى 3 فنيين في مدينتك. AMR منصة فقط: اتفق على السعر والموعد والدفع مع الفني مباشرة.",
+          "steps": [
+            "اشرح المشكلة، مثل «السيارة ترجّ وضوء المحرك مضاء».",
+            "يحلل المساعد المشكلة ويعرض قطع الغيار والورش القريبة.",
+            "اضغط «أحتاج فنيًا» - يصل الطلب إلى 3 فنيين في المدينة.",
+            "يتواصل معك الفني عبر واتساب أو تيليجرام."
+          ],
+          "features": [
+            "تحليل المشكلة بالمساعد",
+            "سيارات ومنازل وصناعة",
+            "طلب مجاني إلى 3 فنيين",
+            "قطع غيار وورش قريبة",
+            "تقييمات 👍/👎 وشارة «موثّق»",
+            "للفنيين: 50 ريالًا شهريًا"
+          ]
+        },
+        "uz": {
+          "tagline": "Yaqin ustalar: avto, uy va uskunalar ta'miri",
+          "description": "Muammoni o'z so'zlaringiz bilan yozing - yordamchi nima bo'lishi mumkinligini, ehtiyot qismlar va yaqin ustalarni ko'rsatadi. «Usta kerak» so'rovi shahringizdagi 3 ustaga bepul boradi. AMR faqat maydoncha: narx, muddat va to'lovni usta bilan o'zingiz kelishasiz.",
+          "steps": [
+            "Muammoni yozing: masalan, «mashina siltanadi, dvigatel chirog'i yonadi».",
+            "Yordamchi tahlil qilib, yaqin ehtiyot qismlar va ustaxonalarni ko'rsatadi.",
+            "«Usta kerak» tugmasini bosing - so'rov shahardagi 3 ustaga boradi.",
+            "Usta siz bilan WhatsApp yoki Telegram'da bog'lanadi."
+          ],
+          "features": [
+            "Yordamchi muammoni tahlil qiladi",
+            "Avto, uy va sanoat",
+            "3 ustaga bepul so'rov",
+            "Yaqin ehtiyot qismlar va ustaxonalar",
+            "👍/👎 baholar va «Tekshirilgan» belgisi",
+            "Ustalarga - oyiga 50 SAR"
+          ]
+        },
+        "tg": {
+          "tagline": "Устоҳо дар наздикӣ: таъмири мошин, хона ва таҷҳизот",
+          "description": "Мушкилро бо суханони худ нависед - ёрдамчӣ мегӯяд, ки сабаб чӣ буда метавонад, қисмҳои эҳтиётӣ ва устоҳои наздикро нишон медиҳад. Дархости «Усто лозим» ройгон ба 3 устои шаҳратон меравад. AMR танҳо майдонча аст: нарх, мӯҳлат ва пардохтро бо усто худатон мувофиқа мекунед.",
+          "steps": [
+            "Мушкилро нависед: масалан, «мошин ларзида меравад, чароғи муҳаррик фурӯзон аст».",
+            "Ёрдамчӣ таҳлил карда, қисмҳо ва устохонаҳои наздикро нишон медиҳад.",
+            "«Усто лозим»-ро пахш кунед - дархост ба 3 устои шаҳр меравад.",
+            "Усто бо шумо дар WhatsApp ё Telegram тамос мегирад."
+          ],
+          "features": [
+            "Таҳлили мушкил бо ёрдамчӣ",
+            "Мошин, хона ва саноат",
+            "Дархости ройгон ба 3 усто",
+            "Қисмҳо ва устохонаҳои наздик",
+            "Баҳои 👍/👎 ва нишони «Санҷидашуда»",
+            "Барои устоҳо - 50 SAR дар моҳ"
+          ]
+        }
+      }
+    },
+    {
       "slug": "hub",
       "name": "Service Hub",
       "status": "dev",
@@ -787,7 +890,8 @@
             "Бе миёнаравӣ дар пардохт"
           ]
         }
-      }
+      },
+      "hidden": true
     }
   ]
 }

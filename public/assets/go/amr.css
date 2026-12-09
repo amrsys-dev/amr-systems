@@ -1,0 +1,51 @@
+/* Визитка AMR: amrsys.net/go/amr/ (09.12.2026). Без JS и без inline-стилей (CSP сайта). Печатается на А4/наклейку. */
+*{box-sizing:border-box;margin:0}
+html{background:#F3F7F4;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Tahoma,Roboto,sans-serif;color:#0B2A22;min-height:100vh;background:linear-gradient(180deg,#fff,#EEF5F0)}
+main{max-width:480px;margin:0 auto;padding:12px 12px 24px}
+.lang{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+.lang a{font-weight:700;font-size:12px;color:#0E5A45;text-decoration:none;padding:4px 10px;border-radius:999px;border:1px solid #CFE2D8;background:#fff}
+.lang a[aria-current]{background:#0E3B2E;color:#fff;border-color:#0E3B2E}
+.hd{display:flex;align-items:center;gap:12px;margin-top:10px}
+.hd .mono{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#0E3B2E;color:#E9C46A;font-weight:900;font-size:16px;letter-spacing:.04em;border:2px solid #C9A24B}
+.hd b{display:block;font-size:26px;font-weight:900;letter-spacing:-.01em}
+.hd div span{font-size:13px;color:#3F5A50;font-weight:600}
+h1{margin-top:16px;font-size:30px;line-height:1.12;font-weight:900;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#0E7A5A}
+.lead{margin-top:10px;font-size:15.5px;line-height:1.45;color:#30504A;font-weight:500}
+.card{margin-top:14px;padding:12px;border-radius:16px;background:#fff;border:1px solid #D7E6DD}
+.qrcard{text-align:center}
+.qrlink{display:block;width:min(240px,70vw);margin:0 auto}
+.qr{display:block;width:100%;height:auto}
+.scan{margin-top:6px;font-size:14px;font-weight:700;color:#0E5A45}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 10px;border-radius:12px;text-decoration:none;font-weight:800;font-size:15px;color:#0B2A22;background:#fff;border:1px solid #D7E6DD}
+.btn small{display:block;font-weight:600;font-size:11.5px;color:#4C6B60;margin-top:2px}
+.btn.main{background:#0E3B2E;border-color:#0E3B2E;color:#fff}
+.btn.main small{color:#E9C46A}
+h2{margin-top:20px;font-size:18px;font-weight:900}
+.steps{margin-top:8px;padding:0;list-style:none;counter-reset:s;display:grid;gap:6px}
+.steps li{counter-increment:s;display:flex;gap:10px;padding:10px 12px;border-radius:12px;background:#fff;border:1px solid #D7E6DD;font-size:14.5px;line-height:1.4;font-weight:600}
+.steps li::before{content:counter(s);flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#0E3B2E;color:#E9C46A;font-weight:800;font-size:13px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.apps a{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;background:#fff;border:1px solid #D7E6DD;text-decoration:none;color:inherit;min-width:0}
+.apps img{width:40px;height:40px;border-radius:10px;flex:0 0 40px}
+.apps b{display:block;font-size:14.5px}
+.apps small{display:block;font-size:12px;line-height:1.3;color:#4C6B60;font-weight:600}
+.biz{margin-top:14px;padding:12px;border-radius:14px;background:#0E3B2E;color:#E8F2EC;font-size:14.5px;line-height:1.4}
+footer{margin-top:20px;text-align:center;font-size:13px;color:#5E7A70}
+footer a{color:#0E5A45;font-weight:700;text-decoration:none}
+@media (prefers-color-scheme:dark){
+ html,body{background:#0B1713;color:#E8F2EC}
+ .hd div span,.lead,.btn small,.apps small{color:#A9C2B8}
+ .card,.steps li,.apps a,.btn,.lang a{background:#12241E;border-color:#22392F;color:#E8F2EC}
+ h1 em,.scan,footer a{color:#5FD3A6}
+ .lang a[aria-current],.btn.main{background:#C9A24B;border-color:#C9A24B;color:#0B1713}
+ .btn.main small{color:#0B1713}
+}
+@media print{
+ html,body{background:#fff}
+ .lang,.btns,.apps a img{display:none}
+ .qrlink{width:70mm}
+ main{max-width:none}
+}
